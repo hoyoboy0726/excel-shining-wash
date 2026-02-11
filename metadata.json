@@ -1,0 +1,5 @@
+{
+  "name": "Excel 閃亮清洗 - 專業資料處理工具",
+  "description": "一個強大的瀏覽器端工具，提供一鍵式資料清洗功能，包括刪除重複項、修剪空白、日期標準化等，優化您的 Excel 數據。",
+  "requestFramePermissions": []
+}
